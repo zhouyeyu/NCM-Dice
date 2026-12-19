@@ -1,0 +1,9 @@
+/build/
+/node_modules/
+.DS_Store
+*.xcuserstate
+*.dmg
+*.zip
+*.app/
+*.pack
+*.log
